@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.ltecosta.cpu-limits",
   "name": "CPU Limits",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "author": "Lucas Costa",
   "license": "MIT",
   "description": "Per-profile CPU frequency ceilings, turbo and package power limits with live CPU telemetry, for Intel CPUs under intel_pstate.",

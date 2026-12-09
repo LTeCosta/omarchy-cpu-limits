@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.1
+
+- The panel grows to the height the screen leaves for it instead of stopping at a fixed height, so it scrolls only on short screens.
+- The throttling line, the limit titles and descriptions and the turbo description wrap onto more lines instead of being cut short.
+
 ## 3.1.0
 
 - A plugin service reads the CPU status once for every monitor's bar, every 2 s while any monitor's panel is open and every 10 s otherwise, and owns the IPC target; a save on one monitor refreshes every bar.

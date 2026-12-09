@@ -62,7 +62,7 @@ CursorSurface {
         color: row.dim
         font.family: row.fontFamily
         font.pixelSize: Style.font.caption
-        elide: Text.ElideRight
+        wrapMode: Text.WordWrap
       }
     }
 

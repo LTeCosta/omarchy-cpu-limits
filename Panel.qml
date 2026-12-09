@@ -278,7 +278,7 @@ Panel {
     open: root.opened
     focusTarget: keyCatcher
     contentWidth: panel.fittedContentWidth(Style.space(410))
-    contentHeight: panel.fittedContentHeight(content.implicitHeight, Style.space(720))
+    contentHeight: panel.fittedContentHeight(content.implicitHeight)
 
     PanelKeyCatcher {
       id: keyCatcher
@@ -378,6 +378,7 @@ Panel {
             spacing: Style.space(6)
 
             Text {
+              id: throttleIcon
               textFormat: Text.PlainText
               text: root.thermal && root.thermal.throttling ? "󰈸" : "󰔏"
               color: root.thermal && root.thermal.throttling ? root.urgent : root.dim
@@ -387,12 +388,12 @@ Panel {
 
             Text {
               textFormat: Text.PlainText
-              width: parent.width - Style.space(24)
+              width: parent.width - throttleIcon.width - parent.spacing
               text: Model.throttleText(root.thermal) + (Model.atPowerLimit(root.power) ? " · at PL1" : "")
               color: root.thermal && root.thermal.throttling ? root.urgent : root.dim
               font.family: root.fontFamily
               font.pixelSize: Style.font.caption
-              elide: Text.ElideRight
+              wrapMode: Text.WordWrap
             }
           }
 
