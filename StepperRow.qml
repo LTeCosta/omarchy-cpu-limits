@@ -69,7 +69,7 @@ CursorSurface {
           font.family: row.fontFamily
           font.pixelSize: Style.font.body
           font.bold: true
-          elide: Text.ElideRight
+          wrapMode: Text.WordWrap
         }
 
         Text {
@@ -80,7 +80,7 @@ CursorSurface {
           color: row.dim
           font.family: row.fontFamily
           font.pixelSize: Style.font.caption
-          elide: Text.ElideRight
+          wrapMode: Text.WordWrap
         }
       }
 
